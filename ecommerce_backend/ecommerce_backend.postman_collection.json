@@ -1,0 +1,450 @@
+{
+	"info": {
+		"_postman_id": "d2d07454-ff8a-4333-a8ac-553027879e75",
+		"name": "ecommerce_backend",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47157104",
+		"_collection_link": "https://ajpappu143-3659618.postman.co/workspace/Pappu-Sharma's-Workspace~f80f607b-b7a2-422d-8887-904f421af8a1/collection/47157104-d2d07454-ff8a-4333-a8ac-553027879e75?action=share&source=collection_link&creator=47157104"
+	},
+	"item": [
+		{
+			"name": "request-otp",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"mobile\": \"7024075276\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/auth/request-otp/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"request-otp",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "verify-otp",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"mobile\": \"7024075276\",\r\n    \"otp\": \"102954\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/auth/verify-otp/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"auth",
+						"verify-otp",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add_products",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTQwMzM2LCJpYXQiOjE3NTQ5MzU1MzYsImp0aSI6IjhmMmI3MGQwN2IxOTQyMDFiMmViYjFmMGRlOGExMDg3IiwidXNlcl9pZCI6IjEifQ.0kKN3d7E0xFWkuIQdUQpFUeaBR3yYgojwuhRiZOispM",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "\r\n  {\r\n    \"title\": \"Wireless Headphones\",\r\n    \"price\": 150.0,\r\n    \"description\": \"High-quality wireless headphones with noise cancellation.\",\r\n    \"category\": \"Electronics\",\r\n    \"image_url\": \"https://example.com/images/wireless-headphones.jpg\",\r\n    \"sold\": false,\r\n    \"is_sale\": true\r\n  }"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/products/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"products",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "product_list",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTQwMzM2LCJpYXQiOjE3NTQ5MzU1MzYsImp0aSI6IjhmMmI3MGQwN2IxOTQyMDFiMmViYjFmMGRlOGExMDg3IiwidXNlcl9pZCI6IjEifQ.0kKN3d7E0xFWkuIQdUQpFUeaBR3yYgojwuhRiZOispM",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/products/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"products",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "prodict_details",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTQwMzM2LCJpYXQiOjE3NTQ5MzU1MzYsImp0aSI6IjhmMmI3MGQwN2IxOTQyMDFiMmViYjFmMGRlOGExMDg3IiwidXNlcl9pZCI6IjEifQ.0kKN3d7E0xFWkuIQdUQpFUeaBR3yYgojwuhRiZOispM",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/products/2/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"products",
+						"2",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "products_most-bought",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/products/most-bought/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"products",
+						"most-bought",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "cart_create_list",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTcxNjA1LCJpYXQiOjE3NTQ5NjY4MDUsImp0aSI6IjBmYzg0ZjEyNWVlMDRlYzFiODhhYjQ1OTAzMTE0NWFiIiwidXNlcl9pZCI6IjEifQ.ck6a7fwml-Y6ejE2tQhi4R5jXOYS0lLusVCfqFsniXQ",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"product_id\": \"2\",\r\n    \"quantity\":\"5\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/cart/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"cart",
+						""
+					],
+					"query": [
+						{
+							"key": "content-type",
+							"value": null,
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update_cart_list",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTcxNjA1LCJpYXQiOjE3NTQ5NjY4MDUsImp0aSI6IjBmYzg0ZjEyNWVlMDRlYzFiODhhYjQ1OTAzMTE0NWFiIiwidXNlcl9pZCI6IjEifQ.ck6a7fwml-Y6ejE2tQhi4R5jXOYS0lLusVCfqFsniXQ",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n   \r\n    \"quantity\":\"2\"\r\n}"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/cart/1/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"cart",
+						"1",
+						""
+					],
+					"query": [
+						{
+							"key": "content-type",
+							"value": null,
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "order_list",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTcxNjA1LCJpYXQiOjE3NTQ5NjY4MDUsImp0aSI6IjBmYzg0ZjEyNWVlMDRlYzFiODhhYjQ1OTAzMTE0NWFiIiwidXNlcl9pZCI6IjEifQ.ck6a7fwml-Y6ejE2tQhi4R5jXOYS0lLusVCfqFsniXQ",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"product_id\": \"2\"\r\n}"
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/orders/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"orders",
+						""
+					],
+					"query": [
+						{
+							"key": "content-type",
+							"value": null,
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "order-create",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTcxNjA1LCJpYXQiOjE3NTQ5NjY4MDUsImp0aSI6IjBmYzg0ZjEyNWVlMDRlYzFiODhhYjQ1OTAzMTE0NWFiIiwidXNlcl9pZCI6IjEifQ.ck6a7fwml-Y6ejE2tQhi4R5jXOYS0lLusVCfqFsniXQ",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"items\": [\r\n        {\r\n            \"product_id\": 2,\r\n            \"quantity\": 2\r\n        },\r\n        {\r\n            \"product_id\": 1,\r\n            \"quantity\": 4\r\n        }\r\n    ],\r\n    \"payment_mode\": \"COD\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/orders/create/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"orders",
+						"create",
+						""
+					],
+					"query": [
+						{
+							"key": "content-type",
+							"value": null,
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "order-cancel",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU1NTQwMzM2LCJpYXQiOjE3NTQ5MzU1MzYsImp0aSI6IjhmMmI3MGQwN2IxOTQyMDFiMmViYjFmMGRlOGExMDg3IiwidXNlcl9pZCI6IjEifQ.0kKN3d7E0xFWkuIQdUQpFUeaBR3yYgojwuhRiZOispM",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://127.0.0.1:8000/api/orders/2/cancel/",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8000",
+					"path": [
+						"api",
+						"orders",
+						"2",
+						"cancel",
+						""
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
